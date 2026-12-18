@@ -1,16 +1,23 @@
-## Hi there 👋
+# PURPLE-S3RPENT
 
-<!--
-**PURPLE-S3RPENT/purple-s3rpent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity enthusiast | Developer | Systems thinker
 
-Here are some ideas to get you started:
+Exploring the intersection of software engineering, cybersecurity
+and secure infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Learning Rust and Python
+- Exploring defensive cybersecurity
+- Building security-focused software projects
+
+## Technologies
+- Python
+- Rust
+- Linux
+- Git & GitHub
+
+## Projects
+More coming soon.
+
+---
+*Building, learning, and breaking things (responsibly).*
